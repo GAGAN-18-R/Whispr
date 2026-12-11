@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whispr-IIT (ISM) Anonymous Campus Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Whispr</h1>
+    <p>
+    Whispr is a college-exclusive platform where the students of IIT(ISM) can share their thoughts,discuss 
+    any campus queries,ask questions and participate in polls without revealing their identity to anyone. 
+    </p>
+</header>
+    <section id="auth-section">
+        <h2>Log In</h2>
+        <form id="auth-form">
+            <p>
+            <label for="username">Enter your username</label>
+            <input type="text" name="username" id="username" placeholder="username" required>
+            </p>
+            <button type="submit" id="Log-In">Log In</button>
+            <p>OR</p>
+            <button type="button" id="Sign-Up">Sign Up</button>
+        </form>
+    </section>
+    
+    <section id="SignUp-section">
+        <h2>Create an Anonymous account</h2>
+        <form id="signup-form">
+            <p>
+            <label for="signup-email">Enter Your Email Id</label>
+            <input type="email" name="email" id="signup-email" placeholder="email@iitism.ac.in" required>
+            </p>
+            <p>
+            <label for="signup-password">Enter your Password</label>
+            <input type="password" name="password" id="signup-password" placeholder="Password" required>
+            </p>
+            <p>
+            <button type="submit" id="create-account">Sign Up</button>
+            </p>
+            <p>
+            <button type="button" id="back-to-login">Already Have account?</button>
+            </p>
+         </form>
+    </section>
+
+    <section id="choice-selection">
+        <h2>Welcome, <span id="user-name">Anonymous Student</span>!</h2>
+        <p>
+        <button type="button" id="go-create">Create a Post or Poll</button>
+        </p>
+        <p>
+        <button type="button" id="go-view">View a post or poll</button>
+        </p>
+    </section>
+    <section id="create-section">
+        <p>
+            <button type="button" id="back-from-create">Return to main menu</button>
+        </p>
+        <form id="post-form">
+            <h2>Write an Anonymous Post</h2>
+            <p>
+                <label for="post-title">Enter Post Title</label>
+                <input type="text" id="post-title" placeholder="Title" required>
+            </p>
+            <p>
+                <label for="post-category">Select Post Category</label>
+                <select id="post-category">
+                    <option value="Academics">Academics</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Food">Food</option>
+                </select>
+            </p>
+            <p>
+                <label for="post-body"></label>
+                <textarea id="post-body" rows="4" placeholder="Write your thoughts here" required></textarea>
+            </p>
+            <p>
+                <button type="submit" id="add-post-btn">Post Anonymously</button>
+            </p>
+        </form>
+        <form id="poll-form">
+            <h2>Write a Campus Poll</h2>
+            <p>
+                <label for="poll-ques">Enter the Poll Question</label>
+                <input type="text" id="poll-ques" placeholder="Question?" required>
+            </p>
+            <p>
+                <label for="opt-1"></label>
+                <input type="text" id="opt-1" placeholder="Option 1" required>
+            </p>
+            <p>
+                <label for="opt-2"></label>
+                <input type="text" id="opt-2" placeholder="Option 2" required>  
+            </p>
+            <p>
+                <button type="submit" id="add-poll-btn">Create Poll</button>
+            </p>
+        </form>
+    </section>
+    <main id="feed-section">
+        <h2>Welcome to Feed Section</h2>
+        <p>
+            <button type="button" id="back-from-feed">Return to main menu</button>
+        </p>
+        <p>
+          <button type="button" class="filter-btn" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Academics">Academics</button>
+          <button type="button" class="filter-btn" data-category="Hostel">Hostel</button>
+          <button type="button" class="filter-btn" data-category="Food">Food</button>  
+        </p>
+        <div id="feed-list">
+            <div class="post-card">
+              <h3>Sample Post Title</h3>
+              <p>Sample campus query text goes here...</p>
+              <button type="button" class="upvote-btn">▲ Upvote (<span class="vote-count">0</span>)</button>
+              <button type="button" class="downvote-btn">▼ Downvote</button>
+              <span class="tag">Hostel</span> and <span class="author">Posted by random user</span>
+            </div>
+            <div class="poll-card">
+               <h3>Sample Poll Question?</h3>
+               <p>
+               <input type="radio" name="sample-poll" id="sample-opt1" value="Option 1">
+               <label for="sample-opt1">Option 1</label>
+               </p>
+               <p>
+               <input type="radio" name="sample-poll" id="sample-opt2" value="Option 2">
+               <label for="sample-opt2">Option 2</label>
+               </p>
+               <button type="button" class="vote-poll-btn">Submit Vote</button>
+               <span class="author">Poll by random user</span>
+        </div>
+        </div>
+    </main>
+  </body>
+ </html>
